@@ -466,6 +466,26 @@ lt:
       person_notifications: Pranešimai - klientas
       promote: Skatinti
       resources: Ištekliai
+      search: Ieškoti nustatymuose
+      search_no_results: Nieko nerasta
+      search_results: "Rezultatai: %{number}"
+      search_words:
+        billing: sąskaita kortelė planas
+        client_allow_cancellation: atšaukti atšaukimas
+        client_closed_for_holidays: atostogos šventė
+        client_css_url: spalva šriftas stilius
+        client_payment_provider: stripe kortelė
+        client_purge_data_period: bdar ištrinti privatumas
+        client_settings_waitlist_enabled: laukiančiųjų sąrašas eilė
+        client_settings_waitlist_promotion_mode: laukiančiųjų sąrašas eilė
+        client_settings_waitlist_text: laukiančiųjų sąrašas eilė
+        client_subdomain: domenas adresas
+        client_template: tema
+        communication: whatsapp
+        credit_card: kredito kortelė
+        price: pvm mokestis
+        resources: darbuotojas personalas kambarys
+        users: darbuotojas personalas prieiga prisijungimas
       service_appointments: Paslaugos
       service_attendances: Įvykių tipai
       sms_credits: SMS kreditai

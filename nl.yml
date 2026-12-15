@@ -21,6 +21,27 @@ nl:
         email: Email
         name: Naam
         phonenumber: Mobiel telefoonnummer
+    menu_setup:
+      search: Zoeken in instellingen
+      search_no_results: Geen resultaten
+      search_results: "Resultaten: %{number}"
+      search_words:
+        billing: factuur kaart abonnement
+        client_allow_cancellation: annuleren afzeggen
+        client_closed_for_holidays: vakantie feestdag
+        client_css_url: kleur lettertype stijl
+        client_payment_provider: stripe kaart
+        client_purge_data_period: avg gdpr verwijderen privacy
+        client_settings_waitlist_enabled: wachtlijst wachtrij
+        client_settings_waitlist_promotion_mode: wachtlijst wachtrij
+        client_settings_waitlist_text: wachtlijst wachtrij
+        client_subdomain: domein adres
+        client_template: thema
+        communication: whatsapp
+        credit_card: creditcard
+        price: btw belasting
+        resources: medewerker personeel ruimte kamer
+        users: medewerker personeel toegang inloggen gebruikers
     select:
       prompt: Maak een keuze
     submit:

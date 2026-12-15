@@ -466,6 +466,26 @@ fr:
       person_notifications: Notifications - client
       promote: Promouvoir
       resources: Ressources
+      search: Rechercher dans les paramètres
+      search_no_results: Aucun résultat
+      search_results: "Résultats: %{number}"
+      search_words:
+        billing: facture carte abonnement
+        client_allow_cancellation: annuler annulation
+        client_closed_for_holidays: vacances congés jour férié
+        client_css_url: couleur police style
+        client_payment_provider: stripe carte
+        client_purge_data_period: rgpd supprimer confidentialité
+        client_settings_waitlist_enabled: liste d'attente file
+        client_settings_waitlist_promotion_mode: liste d'attente file
+        client_settings_waitlist_text: liste d'attente file
+        client_subdomain: domaine adresse
+        client_template: thème
+        communication: whatsapp
+        credit_card: carte de crédit carte bancaire
+        price: tva taxe
+        resources: employé personnel salle
+        users: employé personnel accès connexion
       service_appointments: Prestations de service
       service_attendances: Types d'événements
       sms_credits: Crédits SMS

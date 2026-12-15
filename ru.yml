@@ -466,6 +466,26 @@ ru:
       person_notifications: Уведомления - клиент
       promote: Продвигать
       resources: Ресурсы
+      search: Поиск в настройках
+      search_no_results: Ничего не найдено
+      search_results: "Результаты: %{number}"
+      search_words:
+        billing: счёт счет карта тариф
+        client_allow_cancellation: отменить отмена
+        client_closed_for_holidays: отпуск праздник
+        client_css_url: цвет шрифт стиль
+        client_payment_provider: stripe карта
+        client_purge_data_period: удалить конфиденциальность gdpr
+        client_settings_waitlist_enabled: лист ожидания очередь
+        client_settings_waitlist_promotion_mode: лист ожидания очередь
+        client_settings_waitlist_text: лист ожидания очередь
+        client_subdomain: домен адрес
+        client_template: тема
+        communication: whatsapp
+        credit_card: кредитная карта
+        price: ндс налог
+        resources: сотрудник персонал комната
+        users: сотрудник персонал доступ вход
       service_appointments: Услуги
       service_attendances: Типы событий
       sms_credits: SMS-кредиты

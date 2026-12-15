@@ -729,6 +729,26 @@ es:
       products: Productos
       promote: Promover
       resources: Recursos
+      search: Buscar en la configuración
+      search_no_results: Sin resultados
+      search_results: "Resultados: %{number}"
+      search_words:
+        billing: factura tarjeta plan
+        client_allow_cancellation: cancelar anular
+        client_closed_for_holidays: vacaciones festivo
+        client_css_url: color fuente estilo
+        client_payment_provider: stripe tarjeta
+        client_purge_data_period: rgpd eliminar borrar privacidad
+        client_settings_waitlist_enabled: lista de espera cola
+        client_settings_waitlist_promotion_mode: lista de espera cola
+        client_settings_waitlist_text: lista de espera cola
+        client_subdomain: dominio dirección
+        client_template: tema
+        communication: whatsapp
+        credit_card: tarjeta de crédito
+        price: iva impuesto
+        resources: empleado personal sala
+        users: empleado personal acceso
       service_appointments: Servicios
       service_attendances: Tipos de eventos
       sms_credits: Créditos SMS

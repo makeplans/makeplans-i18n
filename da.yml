@@ -730,6 +730,26 @@ da:
       products: Produkter
       promote: Promover
       resources: Ressourcer
+      search: Søg i opsætning
+      search_no_results: Ingen resultater
+      search_results: "Resultater: %{number}"
+      search_words:
+        billing: faktura kort abonnement
+        client_allow_cancellation: afbestille annullere
+        client_closed_for_holidays: ferie helligdag
+        client_css_url: farve skrifttype stil
+        client_payment_provider: stripe kort
+        client_purge_data_period: gdpr slette privatliv
+        client_settings_waitlist_enabled: venteliste kø
+        client_settings_waitlist_promotion_mode: venteliste kø
+        client_settings_waitlist_text: venteliste kø
+        client_subdomain: domæne adresse
+        client_template: tema
+        communication: whatsapp
+        credit_card: kreditkort
+        price: moms afgift
+        resources: medarbejder ansat lokale rum
+        users: medarbejder ansat adgang login
       service_appointments: Tjenester
       service_attendances: Begivenhedstyper
       sms_credits: SMS-balance

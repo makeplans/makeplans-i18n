@@ -675,6 +675,26 @@ it:
       products: Prodotti
       promote: Promuovi
       resources: Risorse
+      search: Cerca nelle impostazioni
+      search_no_results: Nessun risultato
+      search_results: "Risultati: %{number}"
+      search_words:
+        billing: fattura carta piano abbonamento
+        client_allow_cancellation: annullare disdire cancellare
+        client_closed_for_holidays: ferie vacanze festività
+        client_css_url: colore carattere stile
+        client_payment_provider: stripe carta
+        client_purge_data_period: gdpr eliminare cancellare privacy
+        client_settings_waitlist_enabled: lista d'attesa coda
+        client_settings_waitlist_promotion_mode: lista d'attesa coda
+        client_settings_waitlist_text: lista d'attesa coda
+        client_subdomain: dominio indirizzo
+        client_template: tema
+        communication: whatsapp
+        credit_card: carta di credito
+        price: iva tassa
+        resources: dipendente personale sala stanza
+        users: dipendente personale accesso
       service_appointments: Servizi
       service_attendances: Tipi di eventi
       sms_credits: crediti SMS

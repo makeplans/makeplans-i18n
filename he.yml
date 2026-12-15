@@ -467,6 +467,26 @@ he:
       person_notifications: התראות - לקוח
       promote: לקדם
       resources: אֶמְצָעִי
+      search: חיפוש בהגדרות
+      search_no_results: אין תוצאות
+      search_results: "תוצאות: %{number}"
+      search_words:
+        billing: חשבונית כרטיס מנוי
+        client_allow_cancellation: ביטול לבטל
+        client_closed_for_holidays: חופשה חג
+        client_css_url: צבע גופן עיצוב
+        client_payment_provider: stripe כרטיס
+        client_purge_data_period: מחיקה פרטיות
+        client_settings_waitlist_enabled: רשימת המתנה תור
+        client_settings_waitlist_promotion_mode: רשימת המתנה תור
+        client_settings_waitlist_text: רשימת המתנה תור
+        client_subdomain: דומיין כתובת
+        client_template: ערכת נושא עיצוב
+        communication: whatsapp
+        credit_card: כרטיס אשראי
+        price: 'מע"מ מס'
+        resources: עובד צוות חדר
+        users: עובד צוות גישה כניסה
       service_appointments: שירותים
       service_attendances: סוגי אירועים
       sms_credits: זיכויים ב- SMS

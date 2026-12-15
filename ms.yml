@@ -466,6 +466,26 @@ ms:
       person_notifications: Pemberitahuan - pelanggan
       promote: Mempromosikan
       resources: Sumber
+      search: Cari dalam tetapan
+      search_no_results: Tiada hasil
+      search_results: "Hasil: %{number}"
+      search_words:
+        billing: invois kad pelan langganan
+        client_allow_cancellation: batal pembatalan
+        client_closed_for_holidays: cuti umum
+        client_css_url: warna fon gaya
+        client_payment_provider: stripe kad
+        client_purge_data_period: padam privasi gdpr
+        client_settings_waitlist_enabled: senarai menunggu giliran
+        client_settings_waitlist_promotion_mode: senarai menunggu giliran
+        client_settings_waitlist_text: senarai menunggu giliran
+        client_subdomain: domain alamat
+        client_template: tema
+        communication: whatsapp
+        credit_card: kad kredit
+        price: cukai
+        resources: pekerja kakitangan bilik
+        users: pekerja kakitangan akses log masuk
       service_appointments: Perkhidmatan
       service_attendances: Jenis acara
       sms_credits: Kredit SMS

@@ -714,6 +714,26 @@ de:
       products: Produkte
       promote: Bewerben
       resources: Ressourcen
+      search: Einstellungen durchsuchen
+      search_no_results: Keine Ergebnisse
+      search_results: "Ergebnisse: %{number}"
+      search_words:
+        billing: Rechnung Karte Tarif
+        client_allow_cancellation: stornieren absagen kündigen
+        client_closed_for_holidays: Urlaub Ferien Feiertag
+        client_css_url: Farbe Schrift Stil
+        client_payment_provider: Stripe Karte
+        client_purge_data_period: DSGVO löschen Datenschutz
+        client_settings_waitlist_enabled: Warteliste Warteschlange
+        client_settings_waitlist_promotion_mode: Warteliste Warteschlange
+        client_settings_waitlist_text: Warteliste Warteschlange
+        client_subdomain: Domain Adresse
+        client_template: Design Vorlage
+        communication: whatsapp
+        credit_card: Kreditkarte
+        price: MwSt Steuer
+        resources: Mitarbeiter Personal Raum
+        users: Mitarbeiter Personal Zugang Anmeldung
       service_appointments: Dienstleistungen
       service_attendances: Ereignistypen
       sms_credits: SMS-Guthaben

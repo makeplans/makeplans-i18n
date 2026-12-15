@@ -713,6 +713,26 @@ cs:
       products: Produkty
       promote: Podporovat
       resources: Zdroje
+      search: Hledat v nastavení
+      search_no_results: Žádné výsledky
+      search_results: "Výsledky: %{number}"
+      search_words:
+        billing: faktura karta tarif
+        client_allow_cancellation: zrušení zrušit storno
+        client_closed_for_holidays: dovolená svátek
+        client_css_url: barva písmo styl
+        client_payment_provider: stripe karta
+        client_purge_data_period: gdpr smazat soukromí
+        client_settings_waitlist_enabled: čekací listina fronta
+        client_settings_waitlist_promotion_mode: čekací listina fronta
+        client_settings_waitlist_text: čekací listina fronta
+        client_subdomain: doména adresa
+        client_template: motiv vzhled
+        communication: whatsapp
+        credit_card: kreditní karta
+        price: dph daň
+        resources: zaměstnanec personál místnost
+        users: zaměstnanec personál přístup přihlášení
       service_appointments: Služby
       service_attendances: Typy událostí
       sms_credits: SMS kredity

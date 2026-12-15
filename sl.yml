@@ -11,6 +11,28 @@ sl:
   generic:
     optional: neobvezno
     to: do
+  helpers:
+    menu_setup:
+      search: Išči v nastavitvah
+      search_no_results: Ni rezultatov
+      search_results: "Rezultati: %{number}"
+      search_words:
+        billing: račun kartica naročnina plačilo
+        client_allow_cancellation: preklicati odpoved
+        client_closed_for_holidays: dopust praznik
+        client_css_url: barva pisava slog
+        client_payment_provider: stripe kartica
+        client_purge_data_period: gdpr izbrisati zasebnost
+        client_settings_waitlist_enabled: čakalna lista vrsta
+        client_settings_waitlist_promotion_mode: čakalna lista vrsta
+        client_settings_waitlist_text: čakalna lista vrsta
+        client_subdomain: domena naslov
+        client_template: tema
+        communication: whatsapp
+        credit_card: kreditna kartica
+        price: ddv davek
+        resources: zaposleni osebje soba
+        users: zaposleni osebje dostop prijava uporabniki
   time:
     24h: 'true'
     form_format: HH:mm

@@ -729,6 +729,26 @@ sv:
       products: Produkter
       promote: Marknadsför
       resources: Resurser
+      search: Sök i inställningar
+      search_no_results: Inga träffar
+      search_results: "Träffar: %{number}"
+      search_words:
+        billing: faktura kort abonnemang
+        client_allow_cancellation: avboka avbryta
+        client_closed_for_holidays: semester helgdag
+        client_css_url: färg typsnitt stil
+        client_payment_provider: stripe kort
+        client_purge_data_period: gdpr radera integritet
+        client_settings_waitlist_enabled: väntelista kö
+        client_settings_waitlist_promotion_mode: väntelista kö
+        client_settings_waitlist_text: väntelista kö
+        client_subdomain: domän adress
+        client_template: tema
+        communication: whatsapp
+        credit_card: kreditkort
+        price: moms skatt
+        resources: anställd personal rum
+        users: anställd personal åtkomst inloggning
       service_appointments: Tjänster
       service_attendances: Händelsetyp
       sms_credits: SMS-balans

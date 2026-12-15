@@ -674,6 +674,26 @@ sq:
       products: Produkte
       promote: Promovoni
       resources: Burimet
+      search: Kërko te konfigurimi
+      search_no_results: Nuk ka rezultate
+      search_results: "Rezultatet: %{number}"
+      search_words:
+        billing: faturë kartë plan abonim
+        client_allow_cancellation: anuloj anulim
+        client_closed_for_holidays: pushime festë
+        client_css_url: ngjyrë font stil
+        client_payment_provider: stripe kartë
+        client_purge_data_period: gdpr fshij privatësi
+        client_settings_waitlist_enabled: listë pritjeje radhë
+        client_settings_waitlist_promotion_mode: listë pritjeje radhë
+        client_settings_waitlist_text: listë pritjeje radhë
+        client_subdomain: domen adresë
+        client_template: temë
+        communication: whatsapp
+        credit_card: kartë krediti
+        price: tvsh taksë
+        resources: punonjës staf dhomë
+        users: punonjës staf qasje hyrje
       service_appointments: Shërbimet
       service_attendances: Llojet e ngjarjeve
       sms_credits: Kredite SMS-sh

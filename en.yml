@@ -460,6 +460,8 @@ en:
         interval_rounding: Default rounding to next available time for reservation
         locale: Language (Also defines number and date formatting)
         logo: Logo
+        mail_awaiting_confirmation: Text in awaiting confirmation email
+        mail_awaiting_confirmation_subject: Subject in awaiting confirmation email
         mail_awating_confirmation: Text in awaiting confirmation email
         mail_awating_confirmation_subject: Subject in awaiting confirmation email
         mail_cancellation: Text in cancellation email
@@ -786,6 +788,25 @@ en:
       products: Products
       promote: Promote
       resources: Resources
+      search: Search setup
+      search_no_results: No results
+      search_results: "Results: %{number}"
+      search_words:
+        billing: invoice card plan
+        client_allow_cancellation: cancelling
+        client_closed_for_holidays: vacation
+        client_css_url: color colour font style
+        client_payment_provider: stripe card
+        client_purge_data_period: gdpr delete privacy
+        client_settings_waitlist_enabled: waiting list queue
+        client_settings_waitlist_promotion_mode: waiting list queue
+        client_settings_waitlist_text: waiting list queue
+        client_subdomain: domain address
+        client_template: theme
+        communication: whatsapp
+        price: vat tax
+        resources: staff employee room
+        users: staff employee access login
       service_appointments: Services
       service_attendances: Event types
       sms_credits: SMS credits

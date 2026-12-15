@@ -469,6 +469,26 @@ lv:
       person_notifications: Paziņojumi - klientu
       promote: Publiskie resursi
       resources: Resursi
+      search: Meklēt iestatījumos
+      search_no_results: Nav rezultātu
+      search_results: "Rezultāti: %{number}"
+      search_words:
+        billing: rēķins karte abonements
+        client_allow_cancellation: atcelt atcelšana
+        client_closed_for_holidays: atvaļinājums brīvdiena svētki
+        client_css_url: krāsa fonts stils
+        client_payment_provider: stripe karte
+        client_purge_data_period: vdar dzēst privātums
+        client_settings_waitlist_enabled: gaidīšanas saraksts rinda
+        client_settings_waitlist_promotion_mode: gaidīšanas saraksts rinda
+        client_settings_waitlist_text: gaidīšanas saraksts rinda
+        client_subdomain: domēns adrese
+        client_template: tēma
+        communication: whatsapp
+        credit_card: kredītkarte
+        price: pvn nodoklis
+        resources: darbinieks personāls telpa
+        users: darbinieks personāls piekļuve pieteikšanās
       service_appointments: Pakalpojumi
       service_attendances: Pasākumu veidi
       sms_credits: SMS priekšapmaksa

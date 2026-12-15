@@ -784,6 +784,26 @@ nb:
       products: Produkter
       promote: Promoter
       resources: Ressurser
+      search: Søk i oppsett
+      search_no_results: Ingen treff
+      search_results: "Treff: %{number}"
+      search_words:
+        billing: faktura kort abonnement
+        client_allow_cancellation: avbestille kansellere
+        client_closed_for_holidays: ferie helligdag
+        client_css_url: farge skrift stil
+        client_payment_provider: stripe kort
+        client_purge_data_period: gdpr slette personvern
+        client_settings_waitlist_enabled: kø
+        client_settings_waitlist_promotion_mode: kø
+        client_settings_waitlist_text: kø
+        client_subdomain: domene adresse
+        client_template: tema
+        communication: whatsapp
+        credit_card: kredittkort
+        price: moms avgift
+        resources: ansatt rom
+        users: ansatt tilgang innlogging
       service_appointments: Tjenester
       service_attendances: Arrangementstyper
       sms_credits: SMS-balanse
