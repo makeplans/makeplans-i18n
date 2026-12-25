@@ -1,0 +1,139 @@
+---
+nb:
+  san_francisco:
+    bookings:
+      cancelled:
+        update_calendar: Oppdater kalenderen min
+      new:
+        notice: Bookingen er ikke bekreftet ennå. Sjekk detaljene og trykk på knappen under.
+        page_title: Dine opplysninger
+        submit: Book
+      payment_stripe:
+        title: Betaling
+      pre_payment:
+        info: For å gjennomføre reservasjon av %{service} %{booking} må du forhåndsbetale.
+        submit: Til betaling
+        title: Betaling
+      show:
+        add_to_calendar: Legg til i kalender
+        all: Mine bookinger
+        cancel: Avbestill
+        map: Kart
+        new_reservation: Book en tid til
+        title: Bookingen er bekreftet.
+    categories:
+      index:
+        all_categories: Alle kategorier
+        select_category: Velg en kategori
+    events:
+      index:
+        all_events: Alle arrangementer
+        title: Velg et arrangement
+      show:
+        all_events: Alle arrangementer
+        continue: Meld deg på
+        details: Detaljer
+      week_calendar:
+        all_events: Alle arrangementer
+        next_week: Neste uke
+        none_this_week: Ingen arrangementer denne uken
+        prev_week: Forrige uke
+        this_week: Denne uken
+    generic:
+      all_day: Hele dagen
+      change: Endre
+      check_marked_fields: Sjekk de markerte feltene.
+    gift_cards:
+      new:
+        description: Kjøp et gavekort til noen du bryr deg om. Velg beløp nedenfor.
+        value_label: Verdi
+        value_placeholder: Angi beløp
+    layouts:
+      application:
+        language: Språk
+        login: Logg inn
+        powered: Levert av
+        title: Online booking for %{name}
+    order_cart:
+      checkout:
+        header: Betaling
+        order_total: Ordretotal
+    order_payments:
+      pay_later:
+        payment:
+          description: Din bestilling blir bekreftet. Betaling kan gjøres senere.
+      stripe:
+        payment:
+          payment_details_html: Betaling håndteres sikkert via %{provider}. Alle beløp er i %{currency}.
+      vipps:
+        awaiting_payment:
+          body: Vennligst vent mens transaksjonen bekreftes.
+          error: Vi klarte ikke å bekrefte at betaling ble gjennomført. Kontakt kundeservice og oppgi referansenummer %{order_id}.
+          title: Kontrollerer betaling
+    orders:
+      index:
+        header: Mine kjøp
+        no_orders: Du har ingen kjøp ennå.
+      payment:
+        header: Velg betalingsmetode
+        no_payment_methods: Ingen tilgjengelige betalingsmetoder.
+        select_payment_method: Hvordan vil du betale?
+        stripe: Kredittkort
+      show:
+        back_to_orders: Tilbake til mine kjøp
+        each: per stk
+    partials:
+      steps:
+        details: Dine opplysninger
+        done: Ferdig
+        event: Arrangement
+        provider: Tilbyder
+        service: Tjeneste
+        time: Tid
+    person_sessions:
+      enter_perishable_token:
+        info_html: Vi har sendt en kode til <b>%{recipient}</b>. Skriv den inn her for å fortsette.
+        perishable_token: Kode
+        submit: Bekreft
+        title: Nesten ferdig. Sjekk meldingene dine.
+      perishable_token_form:
+        submit: Send kode
+        title: Logg inn
+    products:
+      index:
+        buy: Kjøp
+    profile:
+      children:
+        new:
+          cancel: Avbryt
+      index:
+        awaiting_approval: Venter på godkjenning
+        my_orders: Mine kjøp
+        title: Mine reservasjoner
+      new:
+        header: Dine kontaktopplysninger
+    providers:
+      index:
+        title: Velg en tilbyder
+    services:
+      available_dates:
+        select_date: Ledige datoer
+      count:
+        select_count: Hvor mange?
+      days:
+        afternoon: Ettermiddag
+        choose: Velg en tid for å fortsette
+        day: Dag
+        earlier: Tidligere dager
+        later: Senere dager
+        morning: Formiddag
+        title: Velg en tid
+      index:
+        all_categories: Alle kategorier
+        buy: Kjøp
+        continue: Velg en tid
+        more_info: Mer informasjon
+        select_service: Velg en tjeneste
+      show:
+        all_services: Alle tjenester
+        continue: Velg en tid

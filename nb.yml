@@ -509,6 +509,7 @@ nb:
         templates:
           amsterdam: Amsterdam
           lviv: Lviv
+          san_francisco: San Francisco
           timisoara: Timişoara
         terms: Vilkår
         time_zone: Tidssone
@@ -661,6 +662,7 @@ nb:
         sms_verification: Tekst i SMS som blir sendt ved verifisering
         template: Kalendermal
         templates:
+          days: Dager
           default: Standard
           list: Liste
           month: Måned

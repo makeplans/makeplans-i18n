@@ -1,0 +1,139 @@
+---
+en:
+  san_francisco:
+    bookings:
+      cancelled:
+        update_calendar: Update my calendar
+      new:
+        notice: Your booking is not confirmed yet. Check the details and press the button below.
+        page_title: Your details
+        submit: Book
+      payment_stripe:
+        title: Payment
+      pre_payment:
+        info: To complete the reservation of %{service} %{booking} you have to make a payment.
+        submit: To payment
+        title: Payment
+      show:
+        add_to_calendar: Add to calendar
+        all: My bookings
+        cancel: Cancel
+        map: Map
+        new_reservation: Book another time
+        title: You're booked.
+    categories:
+      index:
+        all_categories: All categories
+        select_category: Choose a category
+    events:
+      index:
+        all_events: All events
+        title: Choose an event
+      show:
+        all_events: All events
+        continue: Sign up
+        details: Details
+      week_calendar:
+        all_events: All events
+        next_week: Next week
+        none_this_week: No events this week
+        prev_week: Previous week
+        this_week: This week
+    generic:
+      all_day: All day
+      change: Change
+      check_marked_fields: Check the marked fields.
+    gift_cards:
+      new:
+        description: Purchase a gift card for someone special. Choose the amount below.
+        value_label: Value
+        value_placeholder: Enter amount
+    layouts:
+      application:
+        language: Language
+        login: Log in
+        powered: Powered by
+        title: Online booking for %{name}
+    order_cart:
+      checkout:
+        header: Checkout
+        order_total: Order Total
+    order_payments:
+      pay_later:
+        payment:
+          description: Your order will be confirmed. Payment can be made later.
+      stripe:
+        payment:
+          payment_details_html: Payment is processed securely using %{provider}. All amounts are in %{currency}.
+      vipps:
+        awaiting_payment:
+          body: Please wait while we verify the transaction.
+          error: We are unable to verify your payment. Please contact customer service with the reference number %{order_id}.
+          title: Verifying your payment
+    orders:
+      index:
+        header: My Orders
+        no_orders: You have no orders yet.
+      payment:
+        header: Select Payment Method
+        no_payment_methods: No payment methods available.
+        select_payment_method: How would you like to pay?
+        stripe: Credit Card
+      show:
+        back_to_orders: Back to orders
+        each: each
+    partials:
+      steps:
+        details: Your details
+        done: Done
+        event: Event
+        provider: Provider
+        service: Service
+        time: Time
+    person_sessions:
+      enter_perishable_token:
+        info_html: We've sent a code to <b>%{recipient}</b>. Enter it here to continue.
+        perishable_token: Code
+        submit: Confirm
+        title: Almost done. Check your messages.
+      perishable_token_form:
+        submit: Send code
+        title: Log in
+    products:
+      index:
+        buy: Buy
+    profile:
+      children:
+        new:
+          cancel: Cancel
+      index:
+        awaiting_approval: Awaiting approval
+        my_orders: My orders
+        title: My reservations
+      new:
+        header: Account information
+    providers:
+      index:
+        title: Choose a provider
+    services:
+      available_dates:
+        select_date: Available dates
+      count:
+        select_count: How many?
+      days:
+        afternoon: Afternoon
+        choose: Choose a time to continue
+        day: Day
+        earlier: Earlier days
+        later: Later days
+        morning: Morning
+        title: Pick a time
+      index:
+        all_categories: All categories
+        buy: Buy
+        continue: Pick a time
+        more_info: More information
+        select_service: Choose a service
+      show:
+        all_services: All services
+        continue: Pick a time

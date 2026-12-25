@@ -515,6 +515,7 @@ en:
         templates:
           amsterdam: Amsterdam
           lviv: Lviv
+          san_francisco: San Francisco
           timisoara: Timisoara
         terms: Terms and conditions
         time_zone: Timezone
@@ -665,6 +666,7 @@ en:
         sms_verification: Text in verification SMS
         template: Calendar template
         templates:
+          days: Days
           default: Default
           list: List
           month: Month
