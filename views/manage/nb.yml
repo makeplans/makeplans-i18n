@@ -366,6 +366,10 @@ nb:
           custom_domain: Egendefinert domene
           custom_email_sender: Egendefinert e-postavsender
           custom_sms_sender: Egendefinert SMS-avsender ID
+        descriptions:
+          custom_domain: Bruk ditt eget domene for bookingsiden
+          custom_email_sender: Send e-post fra en adresse på ditt eget domene
+          custom_sms_sender: Send SMS med ditt eget navn som avsender
         header: Tillegg
         info: Vi tilbyr ulike betalte tillegg som du kan aktivere. Kontakt oss hvis du har spørsmål.
       api:
