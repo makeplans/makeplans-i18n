@@ -667,6 +667,19 @@ en:
           orders: Orders
           services: Services
           resources: Resources
+        descriptions:
+          bookings: Confirmed and tentative reservations
+          bookings_all: Every reservation, including expired and deleted ones
+          bookings_visible: Active reservations plus cancelled, declined and waitlisted ones
+          categories: Categories with parent category and sort order
+          coupons: Coupons with code, value and validity
+          events: Active events with time, capacity and price
+          gift_cards: Gift cards with code, value and expiry date
+          message_templates: Templates for the messages sent to customers
+          orders: Orders with status, total and paid amount
+          people: Active customers with contact details and custom fields
+          resources: ID and title for each resource
+          services: ID, title and duration for each service
         executed: The export is now being sent to your email address. This could take up to 10 minutes if you are exporting a lot of data.
         header: Export data from Makeplans
         info: You will receive an email with a CSV-file attachment.

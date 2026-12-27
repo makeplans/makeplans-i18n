@@ -652,6 +652,19 @@ nb:
           people: Kunder
           resources: Ressurser
           services: Tjenester
+        descriptions:
+          bookings: Bekreftede og foreløpige reservasjoner
+          bookings_all: Alle reservasjoner, også utløpte og slettede
+          bookings_visible: Aktive reservasjoner samt kansellerte, avslåtte og de på venteliste
+          categories: Kategorier med overordnet kategori og sortering
+          coupons: Kuponger med kode, verdi og gyldighet
+          events: Aktive arrangementer med tidspunkt, kapasitet og pris
+          gift_cards: Gavekort med kode, verdi og utløpsdato
+          message_templates: Maler for meldingene som sendes til kunder
+          orders: Bestillinger med status, totalbeløp og betalt beløp
+          people: Aktive kunder med kontaktinformasjon og egendefinerte felt
+          resources: ID og tittel for hver ressurs
+          services: ID, tittel og varighet for hver tjeneste
         executed: Eksportfilen sendes nå til din epost-adresse. Dette kan ta opp til 10 minutter hvis det eksporteres mye data.
         header: Eksporter data fra Makeplans
         info: Du vil motta en epost med CSV-fil som vedlegg.
