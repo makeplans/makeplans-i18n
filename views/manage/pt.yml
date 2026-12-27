@@ -366,6 +366,10 @@ pt:
           custom_domain: Domínio personalizado
           custom_email_sender: Remetente de e-mail personalizado
           custom_sms_sender: ID de remetente SMS personalizado
+        descriptions:
+          custom_domain: Utilize o seu próprio domínio no site de reservas
+          custom_email_sender: Envie e-mails a partir de um endereço no seu próprio domínio
+          custom_sms_sender: Envie SMS com o seu próprio nome como remetente
         header: Extras
         info: Oferecemos vários extras pagos que pode ativar. Contacte-nos se tiver alguma questão.
       api:

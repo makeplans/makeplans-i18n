@@ -366,6 +366,10 @@ en:
           custom_domain: Custom domain
           custom_email_sender: Custom email sender
           custom_sms_sender: Custom SMS sender ID
+        descriptions:
+          custom_domain: Use your own domain for the booking site
+          custom_email_sender: Send emails from an address on your own domain
+          custom_sms_sender: Send SMS with your own name as the sender
         header: Addons
         info: We offer various paid addons that you can enable. Please contact us if you have any questions.
       api:
