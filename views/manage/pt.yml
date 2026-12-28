@@ -656,7 +656,7 @@ pt:
       export_info:
         data_types:
           bookings: Reservas
-          bookings_all: Reservas (todas)
+          bookings_all: Reservas (todas, incluindo eliminadas)
           bookings_visible: Reservas (incluindo cancelamentos)
           categories: Categorias
           coupons: Cupões
@@ -667,19 +667,6 @@ pt:
           orders: Encomendas
           services: Serviços
           resources: Recursos
-        descriptions:
-          bookings: Reservas confirmadas e provisórias
-          bookings_all: Todas as reservas, incluindo as expiradas e eliminadas
-          bookings_visible: Reservas ativas e também as canceladas, recusadas e em lista de espera
-          categories: Categorias com categoria principal e ordenação
-          coupons: Cupões com código, valor e validade
-          events: Eventos ativos com horário, capacidade e preço
-          gift_cards: Cartões-oferta com código, valor e data de validade
-          message_templates: Modelos das mensagens enviadas aos clientes
-          orders: Encomendas com estado, total e montante pago
-          people: Clientes ativos com dados de contacto e campos personalizados
-          resources: ID e título de cada recurso
-          services: ID, título e duração de cada serviço
         executed: A exportação está a ser enviada para o seu endereço de e-mail. Pode demorar até 10 minutos se estiver a exportar muitos dados.
         header: Exportar dados do Makeplans
         info: Receberá um e-mail com um ficheiro CSV em anexo.
