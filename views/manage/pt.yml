@@ -656,7 +656,7 @@ pt:
       export_info:
         data_types:
           bookings: Reservas
-          bookings_all: Reservas (todas)
+          bookings_all: Reservas (todas, incluindo eliminadas)
           bookings_visible: Reservas (incluindo cancelamentos)
           categories: Categorias
           coupons: Cupões

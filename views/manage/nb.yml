@@ -641,7 +641,7 @@ nb:
       export_info:
         data_types:
           bookings: Reservasjoner (kun aktive)
-          bookings_all: Reservasjoner (alle)
+          bookings_all: Reservasjoner (alle, inkludert slettede)
           bookings_visible: Reservasjoner (inkludert kansellerte)
           categories: Kategorier
           coupons: Kuponger
