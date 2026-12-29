@@ -976,6 +976,13 @@ pt:
         select_list: 'Selecione uma lista onde os novos clientes são adicionados como subscritores:'
       index:
         api: API
+        categories:
+          crm: CRM
+          email: Newsletter
+          invoice: Contabilidade
+          other: Outros
+          payment: Pagamento
+          video: Videochamadas
         header: Integrações
         web_hooks: Webhooks
       mailchimp:

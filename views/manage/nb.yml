@@ -989,6 +989,13 @@ nb:
         password: API-key
       index:
         api: API
+        categories:
+          crm: CRM
+          email: Nyhetsbrev
+          invoice: Regnskap
+          other: Annet
+          payment: Betaling
+          video: Videomøter
         header: Integrasjoner
         web_hooks: Webhooks
       klaviyo:

@@ -976,6 +976,13 @@ en:
         select_list: 'Select a list where new customers are added as subscribers:'
       index:
         api: API
+        categories:
+          crm: CRM
+          email: Newsletter
+          invoice: Accounting
+          other: Other
+          payment: Payment
+          video: Video meetings
         header: Integrations
         web_hooks: Webhooks
       mailchimp:
