@@ -752,6 +752,7 @@ da:
         users: medarbejder ansat adgang login
       service_appointments: Tjenester
       service_attendances: Begivenhedstyper
+      shop: Butik
       sms_credits: SMS-balance
       tools: Værktøj
       user_notifications: Notifikation - bruger

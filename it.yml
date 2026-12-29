@@ -697,6 +697,7 @@ it:
         users: dipendente personale accesso
       service_appointments: Servizi
       service_attendances: Tipi di eventi
+      shop: Negozio
       sms_credits: crediti SMS
       tools: Strumenti
       user_notifications: Notifiche - utente

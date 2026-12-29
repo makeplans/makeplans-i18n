@@ -735,6 +735,7 @@ cs:
         users: zaměstnanec personál přístup přihlášení
       service_appointments: Služby
       service_attendances: Typy událostí
+      shop: Obchod
       sms_credits: SMS kredity
       tools: Nástroje
       user_notifications: Oznámení - uživatel

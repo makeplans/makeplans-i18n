@@ -208,6 +208,7 @@ pl:
         price: vat podatek
         resources: pracownik personel pokój
         users: pracownik personel dostęp logowanie użytkownicy
+      shop: Sklep
     payment:
       fields:
         cvc: Kod CVC

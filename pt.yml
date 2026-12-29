@@ -801,6 +801,7 @@ pt:
         users: funcionário pessoal acesso
       service_appointments: Serviços
       service_attendances: Tipos de evento
+      shop: Loja
       sms_credits: Créditos SMS
       tools: Ferramentas
       user_notifications: Notificações - utilizador

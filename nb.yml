@@ -808,6 +808,7 @@ nb:
         users: ansatt tilgang innlogging
       service_appointments: Tjenester
       service_attendances: Arrangementstyper
+      shop: Butikk
       sms_credits: SMS-balanse
       tools: Verktøy
       user_notifications: Brukervarslinger
