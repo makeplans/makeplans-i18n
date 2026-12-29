@@ -653,6 +653,9 @@ pt:
           delete: Remover o URL de incorporação.
           header: Incorporar o site de reservas num domínio de terceiros
           info: Para poder adicionar o seu site de reservas ao seu próprio site como iframe ou fazer pedidos públicos à API a partir do seu site, tem de adicionar o URL do seu site por razões de segurança.
+          widget: Utilize o widget de reservas para que os clientes possam reservar diretamente no seu site. Só funciona no endereço do site que adicionar aqui.
+          widget_code: Obter o código do widget de reservas
+          widget_demos: Ver demonstrações do widget
       export_info:
         data_types:
           bookings: Reservas
@@ -701,6 +704,19 @@ pt:
         generate_booking_button: Gerar botão de reserva para o seu site
         header: Promover o seu site de reservas
         qr_code: Código QR
+        widget: Widget de reservas
+        widget_activate: Adicione o endereço do seu site para ativar o widget
+        widget_activated: "O widget está ativado para %{url}."
+        widget_change: Alterar o endereço do site
+        widget_code_info: Copie o código HTML abaixo e cole-o onde pretende ter o formulário de reserva na sua página. Os clientes escolhem entre os seus serviços. A documentação explica como mostrar um único serviço e como adaptar as cores e os tipos de letra.
+        widget_demos: Ver demonstrações
+        widget_docs: Documentação
+        widget_html: Código HTML do widget de reservas
+        widget_image: Dois exemplos do widget de reservas em cores diferentes
+        widget_info: Permita que os clientes reservem diretamente no seu próprio site, sem sair da página. O widget pode ser adaptado às suas cores e tipos de letra.
+        widget_not_activated: O widget só funciona no endereço do site que adicionou no Makeplans.
+        widget_step_activate: "1. Ative o widget"
+        widget_step_code: "2. Adicione o código ao seu site"
       sms_sender:
         new:
           sms_sender_name: Nome do remetente SMS

@@ -653,6 +653,9 @@ en:
           delete: Remove the embed URL.
           header: Embed the booking site on a third party domain
           info: To be able to add your booking site on your own website as an iframe or perform public API request from your website you must add your website URL due to security.
+          widget: Use the booking widget to let customers book directly on your website. It only works on the website address you add here.
+          widget_code: Get the code for the booking widget
+          widget_demos: See demos of the widget
       export_info:
         data_types:
           bookings: Reservations
@@ -701,6 +704,19 @@ en:
         generate_booking_button: Generate booking button for your website
         header: Promote your booking site
         qr_code: QR code
+        widget: Booking widget
+        widget_activate: Add your website address to activate the widget
+        widget_activated: "The widget is activated for %{url}."
+        widget_change: Change website address
+        widget_code_info: Copy the HTML code below and paste it where you want the booking form on your page. Customers choose among your services. The documentation explains how to show a single service and how to match your colours and fonts.
+        widget_demos: See demos
+        widget_docs: Documentation
+        widget_html: HTML code for the booking widget
+        widget_image: Two examples of the booking widget in different colours
+        widget_info: Let customers book directly on your own website, without leaving the page. The widget can be adapted to your colours and fonts.
+        widget_not_activated: The widget only works on the website address you have added in Makeplans.
+        widget_step_activate: "1. Activate the widget"
+        widget_step_code: "2. Add the code to your website"
       sms_sender:
         new:
           sms_sender_name: SMS sender name
