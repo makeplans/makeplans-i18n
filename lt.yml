@@ -488,6 +488,7 @@ lt:
         users: darbuotojas personalas prieiga prisijungimas
       service_appointments: Paslaugos
       service_attendances: Įvykių tipai
+      shop: Parduotuvė
       sms_credits: SMS kreditai
       tools: Įrankiai
       user_notifications: Pranešimai - vartotojas

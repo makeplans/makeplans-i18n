@@ -33,6 +33,7 @@ sl:
         price: ddv davek
         resources: zaposleni osebje soba
         users: zaposleni osebje dostop prijava uporabniki
+      shop: Trgovina
   time:
     24h: 'true'
     form_format: HH:mm

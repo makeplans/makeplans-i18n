@@ -488,6 +488,7 @@ fr:
         users: employé personnel accès connexion
       service_appointments: Prestations de service
       service_attendances: Types d'événements
+      shop: Boutique
       sms_credits: Crédits SMS
       tools: Outils
       user_notifications: Notifications - utilisateur

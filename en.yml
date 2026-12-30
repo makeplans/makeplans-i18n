@@ -811,6 +811,7 @@ en:
         users: staff employee access login
       service_appointments: Services
       service_attendances: Event types
+      shop: Shop
       sms_credits: SMS credits
       tools: Tools
       user_notifications: Notifications - user

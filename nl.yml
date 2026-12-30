@@ -42,6 +42,7 @@ nl:
         price: btw belasting
         resources: medewerker personeel ruimte kamer
         users: medewerker personeel toegang inloggen gebruikers
+      shop: Winkel
     select:
       prompt: Maak een keuze
     submit:

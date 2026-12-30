@@ -751,6 +751,7 @@ es:
         users: empleado personal acceso
       service_appointments: Servicios
       service_attendances: Tipos de eventos
+      shop: Tienda
       sms_credits: Créditos SMS
       tools: Herramientas
       user_notifications: 'Notificaciones: usuario'
