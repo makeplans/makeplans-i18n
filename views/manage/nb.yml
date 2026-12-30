@@ -638,6 +638,9 @@ nb:
           delete: Fjern den innebygde URL-en.
           header: Bygg inn bookingsiden på et tredjepartsdomene
           info: For å kunne legge til bookingsiden din på ditt eget nettsted som en iframe eller utføre offentlige API-forespørsler fra nettstedet ditt, må du legge til nettadressen din av sikkerhetshensyn.
+          widget: Bruk bookingwidgeten for å la kunder booke direkte på nettsiden din. Den fungerer bare på nettadressen du legger til her.
+          widget_code: Hent koden til bookingwidgeten
+          widget_demos: Se demoer av widgeten
       export_info:
         data_types:
           bookings: Reservasjoner (kun aktive)
@@ -701,6 +704,19 @@ nb:
         generate_booking_button: Generer knapp til din nettside
         header: Promoter din bookingside
         qr_code: QR-kode
+        widget: Bookingwidget
+        widget_activate: Legg til nettadressen din for å aktivere widgeten
+        widget_activated: "Widgeten er aktivert for %{url}."
+        widget_change: Endre nettadresse
+        widget_code_info: Kopier HTML-koden nedenfor og lim den inn der du vil ha bookingskjemaet på siden din. Kundene velger blant tjenestene dine. Dokumentasjonen forklarer hvordan du viser kun én tjeneste og hvordan du tilpasser farger og skrifttyper.
+        widget_demos: Se demoer
+        widget_docs: Dokumentasjon
+        widget_html: HTML-kode for bookingwidgeten
+        widget_image: To eksempler på bookingwidgeten i ulike farger
+        widget_info: La kunder booke direkte på din egen nettside, uten å forlate siden. Widgeten kan tilpasses dine farger og skrifttyper.
+        widget_not_activated: Widgeten fungerer bare på nettadressen du har lagt til i Makeplans.
+        widget_step_activate: "1. Aktiver widgeten"
+        widget_step_code: "2. Legg koden inn på nettsiden din"
       sms_sender:
         new:
           sms_sender_name: SMS-avsendernavn
