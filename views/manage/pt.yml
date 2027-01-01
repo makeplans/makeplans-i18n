@@ -411,6 +411,13 @@ pt:
         in_process:
           header: Alteração de fuso horário em curso
           info: Todas as reservas e mensagens serão atualizadas em breve. *Não* execute esta função novamente.
+      communication:
+        show:
+          descriptions:
+            email: Endereço do remetente e mensagens de e-mail
+            ical: Título e descrição da entrada no calendário
+            sms: Textos para confirmações, lembretes e alterações
+            whatsapp: Ligue o seu número de WhatsApp
       migrate_bookings:
         edit:
           deactivated: desativado

@@ -411,6 +411,13 @@ nb:
         in_process:
           header: Tidssoneendring pågår
           info: Alle reservasjoner og meldinger vil bli oppdatert snart. Kjør *ikke* denne funksjonen igjen.
+      communication:
+        show:
+          descriptions:
+            email: Avsenderadresse og epostmeldinger
+            ical: Tittel og beskrivelse i kalenderoppføringen
+            sms: Tekster for bekreftelser, påminnelser og endringer
+            whatsapp: Koble til WhatsApp-nummeret ditt
       configuration:
         header: Oppsett av Makeplans
         intro: Her kan du endre oppsettet på kontoen din og hvordan Makeplans skal fungere for deg. Du kan legge til tjenester og kategorier som du tilbyr på bookingsiden, endre åpningstider, justere utgående meldinger (SMS og epost), legge til flere brukere og justere flere andre innstillinger i Makeplans.

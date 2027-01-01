@@ -411,6 +411,13 @@ en:
         in_process:
           header: Time zone change in progress
           info: All reservations and messages will be updated shortly. Do *not* run this function again.
+      communication:
+        show:
+          descriptions:
+            email: Sender address and email messages
+            ical: Title and description of the calendar entry
+            sms: Texts for confirmations, reminders and changes
+            whatsapp: Connect your WhatsApp number
       migrate_bookings:
         edit:
           deactivated: deactivated
@@ -515,10 +522,10 @@ en:
           vipps: Vipps
       edit_communication:
         email: Email
-        header: Modify outgoing comminication
+        header: Modify outgoing communication
         ical: iCalendar
         mailer_sender_valid_domain: You have validated %{domain} and Makeplans will send emails on that domain on your behalf. Other email addresses will be specified as reply-to.
-        message_template_info: This is the built-in legacy messages. For multiple message support and more control please use the message tenplate feature.
+        message_template_info: This is the built-in legacy messages. For multiple message support and more control please use the message template feature.
         settings:
           custom_email_sending: Completely override emails with content below (otherwise content is just inserted in standard email)
           custom_sms_sending: Completely override SMS with content below (otherwise content is just inserted in standard SMS)
@@ -560,7 +567,7 @@ en:
         header: Customer notifications
         manual_confirmation: Send message when booking is vetted
         manual_confirmation_message: Send message regarding manual confirmation
-        message_template_info: This is the built-in legacy reminder. For multiple reminders and more control please use the message tenplate feature.
+        message_template_info: This is the built-in legacy reminder. For multiple reminders and more control please use the message template feature.
         modification_email: Send email when modifying reservation
         modification_sms: Send SMS when modifying reservation
         outgoing_messages_info: 'Makeplans will suggest to send email/SMS (whatever you set up as verification method) when you create, modify or cancel a reservation. Some messages such as cancellation occurs automatically. You can deactivate automatic messages (for example when moving a reservation by dragging it in the calendar, cancellation or creating a new reservation using the API) or deactivate suggestion to send messages in the form by changing the settings below. Note: This does not apply to the booking site. The booking site will always automatically send messages based on your verificaiton method.'
